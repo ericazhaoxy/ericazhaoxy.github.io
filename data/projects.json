@@ -1,5 +1,22 @@
 [
   {
+    "title": "Experiment Analyzer: A/B Testing & Uplift Modeling",
+    "subtitle": "Causal Inference • Experimentation • Streamlit Dashboard",
+    "description": "Python toolkit and interactive dashboard for trustworthy A/B test readouts on Criteo's 14M-user ad experiment. Caught a covariate imbalance that SRM missed: the naive lift (+27%) overstated the doubly-robust AIPW estimate (+18.5%) by ~46%. CUPAC cut required sample size by 34%, mSPRT kept peeking false positives at 1.2% (vs 24%), and an uplift model's top 10% captured 81% of incremental visits. Live demo: ab-uplift-kit.streamlit.app",
+    "image": "/experiment-analyzer.jpg",
+    "link": "https://github.com/ericazhaoxy/ab-uplift-kit",
+    "tags": [
+      "A/B Testing",
+      "Causal Inference",
+      "AIPW",
+      "CUPED/CUPAC",
+      "Sequential Testing",
+      "Uplift Modeling",
+      "LightGBM",
+      "Streamlit"
+    ]
+  },
+  {
     "title": "Adaptive AI Assistant",
     "subtitle": "AI • Prompt Engineering • Evaluation",
     "description": "Built and iterated LLM-powered workflows for leaning assistant: prompt + rubric design, structured outputs, evaluation criteria, and quality analysis against real user tasks. Focused on reliability, consistency, and measurable improvements. (Company project; details are confidential.)",
