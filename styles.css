@@ -1,8 +1,7 @@
 @font-face {
-  font-family: "Bricolage Grotesque";
-  src: url("fonts/bricolage.woff2") format("woff2-variations");
+  font-family: "Plus Jakarta Sans";
+  src: url("fonts/jakarta.woff2") format("woff2-variations");
   font-weight: 200 800;
-  font-stretch: 75% 100%;
   font-display: swap;
 }
 @font-face {
@@ -32,7 +31,7 @@
   --blue-wash: #EEF4FC;
   --pink-wash: #FCEFF4;
 
-  --sans: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
 
   --rail: 11rem;
@@ -81,32 +80,32 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); margin: 0; }
   margin: 0 auto;
   padding: clamp(2.5rem, 6vw, 4.5rem) var(--gap) clamp(2rem, 5vw, 3.5rem);
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   gap: var(--gap);
   align-items: center;
 }
 
 h1 {
-  font-size: clamp(2.6rem, 6vw, 4.4rem);
-  font-weight: 700;
-  font-stretch: 85%;
-  line-height: 1;
-  letter-spacing: -0.02em;
+  font-size: clamp(2.2rem, 4.4vw, 3.3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
 }
 
 .role {
   font-family: var(--sans);
-  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-size: clamp(1.1rem, 1.8vw, 1.3rem);
   font-weight: 500;
+  letter-spacing: 0.01em;
   color: var(--pink-ink);
-  margin: 0.5rem 0 1.1rem;
+  margin: 0.7rem 0 1.3rem;
 }
 
 .lede {
   font-size: clamp(1.3rem, 2.2vw, 1.55rem);
   line-height: 1.4;
-  margin: 0 0 1rem;
-  max-width: 34ch;
+  margin: 0 0 1.1rem;
+  max-width: 40ch;
 }
 
 .proof { list-style: none; margin: 0 0 1.2rem; padding: 0; max-width: 62ch; }
@@ -188,7 +187,7 @@ main > section > :not(h2) { grid-column: 2; }
   margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
 }
 .feature .shot { order: -1; }
-.feature h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; font-stretch: 90%; letter-spacing: -0.01em; }
+.feature h3 { font-size: clamp(1.5rem, 2.8vw, 1.9rem); font-weight: 650; letter-spacing: -0.015em; }
 .feature p { margin: 0 0 1rem; max-width: 62ch; }
 .when { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0.25rem 0 1.1rem !important; }
 .note { color: var(--muted); font-style: italic; }
@@ -304,10 +303,12 @@ main > section > :not(h2) { grid-column: 2; }
 
 footer { max-width: 72rem; margin: 0 auto; padding: 0 var(--gap) 3rem; }
 .foot { border-top: 1px solid var(--line); padding-top: clamp(3rem, 7vw, 5rem); }
-footer p { margin: 0 0 0.75rem; font-family: var(--sans); font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 500; }
+footer p { margin: 0 0 0.75rem; font-family: var(--sans); font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 500; letter-spacing: -0.01em; }
 footer .small { font-size: 1rem; display: flex; gap: 1.4rem; }
 
 /* ---------- responsive ---------- */
+@media (min-width: 961px) { h1 { white-space: nowrap; } }
+
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; align-items: start; }
   .signature { max-width: 30rem; }
