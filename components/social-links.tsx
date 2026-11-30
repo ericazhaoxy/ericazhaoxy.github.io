@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Github, Linkedin, Mail, Newspaper } from "lucide-react"
+import { Github, Linkedin, Mail } from "lucide-react"
 
 export function SocialLinks() {
   return (
@@ -56,22 +56,6 @@ export function SocialLinks() {
         </span>
       </div>
 
-      {/* Substack Button with tooltip below */}
-      <div className="relative group flex items-center">
-        <Link href="https://ericazhaoxy.substack.com" target="_blank" rel="noreferrer">
-          <Button
-            variant="outline"
-            size="icon"
-            className="transition-all duration-300 group-hover:bg-orange-500 group-hover:text-white group-hover:shadow-2xl dark:group-hover:bg-orange-400 dark:group-hover:text-orange-950"
-          >
-            <Newspaper className="h-4 w-4" />
-            <span className="sr-only">Substack</span>
-          </Button>
-        </Link>
-        <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 top-14 opacity-0 group-hover:opacity-100 group-hover:top-16 transition-all duration-300 bg-popover text-popover-foreground text-xs px-4 py-2 rounded shadow-lg whitespace-nowrap z-50 font-bold scale-90 group-hover:scale-100">
-          read my notes ✍️
-        </span>
-      </div>
     </div>
   )
 }

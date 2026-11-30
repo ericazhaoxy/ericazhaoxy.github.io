@@ -10,8 +10,6 @@ import { Footer } from "@/components/footer";
 import { ProjectStack } from "@/components/project-stack";
 import { AboutSection } from "../components/about-section";
 import { ChevronUp } from "lucide-react";
-import writing from "@/data/writing.json";
-import Link from "next/link";
 import education from "@/data/education.json";
 import EventsVolunteeringSection from "@/components/EventsVolunteeringSection";
 
@@ -23,13 +21,6 @@ export default function Page() {
   const [headerVisible, setHeaderVisible] = useState(false);
   const [showBackToTop, setShowBackToTop] = useState(false);
   const splashComplete = useSplashComplete();
-  const writingPosts = ((writing as any)?.posts ??
-    (writing as any) ??
-    []) as Array<{
-    title: string;
-    url: string;
-    tag?: string;
-  }>;
 
   useEffect(() => {
     if (!splashComplete) return;
@@ -125,43 +116,6 @@ export default function Page() {
                   </div>
                 ))}
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Writing Section */}
-        <section
-          id="writing"
-          className="py-16 md:py-24 px-4 md:px-8 relative z-10"
-        >
-          <h2 className="text-3xl font-bold mb-6 text-center text-gradient bg-gradient-to-r from-pink-400 via-teal-400 to-purple-400 bg-clip-text text-transparent">
-            Writing
-          </h2>
-          <div className="max-w-2xl mx-auto text-center text-muted-foreground">
-            <p className="mb-8">
-              Short notes + longer essays from building and events.
-            </p>
-
-            <div className="grid gap-3 text-left">
-              {(writingPosts ?? []).map((post) => (
-                <Link
-                  key={post.url}
-                  href={post.url}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  prefetch={false}
-                  className="block rounded-xl border border-border bg-muted/40 px-6 py-5 transition hover:bg-muted focus:outline-none focus:ring-2 focus:ring-ring pointer-events-auto"
-                >
-                  <div className="text-lg font-semibold text-foreground">
-                    {post.title}
-                  </div>
-                  {post.tag ? (
-                    <div className="mt-1 text-sm text-muted-foreground">
-                      {post.tag}
-                    </div>
-                  ) : null}
-                </Link>
-              ))}
             </div>
           </div>
         </section>
