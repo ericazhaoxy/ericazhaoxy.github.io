@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xueyang (Erica) Zhao, Product Data Scientist</title>
+  <meta name="description" content="Product data scientist working on A/B testing, causal inference and AI product evaluation. Based in San Jose, CA. Works in English, Japanese and Chinese.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Xueyang (Erica) Zhao</h1>
+      <p class="role">Product data scientist</p>
+      <p class="lede">I find out what actually moved the metric, and explain it to the people who decide what ships, in English, Japanese or Chinese.</p>
+      <p class="intro">I spent a year building LLM products as a machine learning engineer. Now I measure products like them: A/B tests, causal inference and evaluation for AI features. Before tech, I studied management at the University of Tokyo and taught in Tokyo for three years, where short lessons trained me to work out fast what someone actually needs. M.S. in data science from George Washington University; studying computer science at Georgia Tech. Based in San Jose.</p>
+      <nav class="links" aria-label="Contact and profiles">
+        <a class="btn primary" href="Xueyang_Zhao_Resume.pdf">Resume (PDF)</a>
+        <a class="btn" href="https://github.com/ericazhaoxy">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ericazhaoxy/">LinkedIn</a>
+        <a class="btn" href="mailto:ericazhaoxy@gmail.com">Email</a>
+      </nav>
+    </div>
+
+    <figure class="signature" aria-labelledby="sig-cap">
+      <svg viewBox="0 0 380 190" role="img" aria-label="Chart: the naive estimate of an ad's lift is +27.1 percent; the corrected AIPW estimate is +18.5 percent, with a 95 percent interval of 17.8 to 19.2 percent.">
+        <defs>
+          <linearGradient id="ci" gradientUnits="userSpaceOnUse" x1="40" x2="340" y1="0" y2="0">
+            <stop offset="0" stop-color="#7FA7DC"/>
+            <stop offset="1" stop-color="#E9A3BE"/>
+          </linearGradient>
+        </defs>
+        <!-- scale: 0% at x=40, 30% at x=340, 10px per point -->
+        <line x1="40" y1="14" x2="40" y2="150" class="zero"/>
+        <g class="ticks">
+          <text x="40" y="176">0%</text>
+          <text x="140" y="176">10%</text>
+          <text x="240" y="176">20%</text>
+          <text x="340" y="176">30%</text>
+        </g>
+        <g class="row naive">
+          <text x="48" y="40" class="label">Naive read</text>
+          <line x1="40" y1="58" x2="311" y2="58" class="track"/>
+          <line x1="302" y1="58" x2="320" y2="58" class="bar"/>
+          <circle cx="311" cy="58" r="6"/>
+          <text x="330" y="63" class="val">+27.1%</text>
+        </g>
+        <g class="row corrected">
+          <text x="48" y="104" class="label">Corrected (AIPW)</text>
+          <line x1="40" y1="122" x2="225" y2="122" class="track grad"/>
+          <line x1="218" y1="122" x2="232" y2="122" class="bar"/>
+          <circle cx="225" cy="122" r="7.5"/>
+          <text x="244" y="127" class="val">+18.5%</text>
+        </g>
+      </svg>
+      <figcaption id="sig-cap">On Criteo's 14M-user ad test, the naive A/B readout overstated the ad's effect by 46%. <a href="#experiment-analyzer">How I caught it</a></figcaption>
+    </figure>
+  </header>
+
+  <main>
+    <section id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Selected work</h2>
+
+      <article class="feature" id="experiment-analyzer">
+        <div class="feature-body">
+          <h3>Experiment Analyzer</h3>
+          <p class="when">A/B testing and uplift toolkit, Sep–Oct 2026</p>
+          <p>Before trusting an A/B test, a data scientist checks whether the split is fair, whether the effect is real and whether the team peeked too early. I built a Python toolkit and dashboard that runs those checks, then used it to audit Criteo's 14-million-user advertising experiment.</p>
+          <p>The standard health check passed, but the groups weren't actually comparable. Correcting for that with a doubly robust estimator brought the ad's lift on visits from +27.1% down to +18.5%.</p>
+          <dl class="stats">
+            <div><dt>Fewer users needed per test</dt><dd>34%</dd></div>
+            <div><dt>False positives from daily peeking, fixed</dt><dd>24% → 1.2%</dd></div>
+            <div><dt>Incremental visits from the top 20% of users</dt><dd>94%</dd></div>
+          </dl>
+          <p class="actions">
+            <a href="https://ab-uplift-kit.streamlit.app">Try the live demo</a>
+            <a href="https://github.com/ericazhaoxy/ab-uplift-kit">Read the code</a>
+          </p>
+        </div>
+        <a class="shot" href="https://ab-uplift-kit.streamlit.app" tabindex="-1" aria-hidden="true">
+          <img src="experiment-analyzer.jpg" alt="" width="1600" height="900" loading="lazy">
+        </a>
+      </article>
+
+      <article class="feature" id="job-agent">
+        <div class="feature-body">
+          <h3>AI Job Search Agent</h3>
+          <p class="when">In progress, since Nov 2026</p>
+          <p>An agent that reads a resume, matches it to job descriptions and drafts tailored application materials, with a person approving every step. Contact details are redacted before any text reaches the model, and the LLM layer returns structured JSON so it can swap between providers.</p>
+          <p class="note">Code and demo coming soon.</p>
+        </div>
+        <div class="shot placeholder" aria-hidden="true">
+          <span>resume</span><span>job description</span><span>tailored draft</span><span>human review</span>
+        </div>
+      </article>
+
+      <h3 class="minor-h">More projects</h3>
+      <ul class="minor">
+        <li>
+          <a href="https://github.com/ericazhaoxy/GapSight-Health">GapSight Health</a>
+          <span>Where mental health demand outpaces provider supply, by U.S. state and month. Google Trends from 400+ queries joined with HRSA data, XGBoost and SHAP, plus a dashboard.</span>
+        </li>
+        <li>
+          <a href="https://github.com/ericazhaoxy/nih-grant-activity-classifier">NIH Grant Activity Classifier</a>
+          <span>Classifies 118k NIH grants by activity type; gradient boosting reached 0.93 macro-F1 against three baselines.</span>
+        </li>
+        <li>
+          <span class="title">Publication</span>
+          <span>Co-author, “A Self-assessment Chatbot Greatly Outperforms Standard LLMs in Teaching Students.” SITE 2026.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="dates">Jul 2025 – Jul 2026</p>
+          <div>
+            <h3>Machine Learning Engineer, MyEdMaster</h3>
+            <p>Built and shipped an adaptive AI tutoring platform on GCP, load-tested to 300 concurrent users with zero server errors. Designed a four-part learner-mastery framework and an 80-case benchmark for evaluating the LLM's adaptive scoring.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">Aug 2024 – May 2025</p>
+          <div>
+            <h3>Graduate Instructional Assistant, George Washington University</h3>
+            <p>Taught data warehousing and visualization labs to 60+ graduate students, most of them new to technical work. Coached teams on SQL and Tableau.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2018 – 2021<br>Tokyo</p>
+          <div>
+            <h3>Management instructor, graduate-school prep</h3>
+            <p>Got students with no business background into top Japanese graduate programs. Designed the syllabus and teaching materials from scratch, taught management and past entrance exams, coached research proposals and interviews, and ran the first consultations that brought new students in. Taught at a private prep school and as a part-time lecturer in Musashino University's preparatory program.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2018 – 2021<br>Tokyo</p>
+          <div>
+            <h3>Chinese language instructor</h3>
+            <p>Taught diplomats, retired professors, businesspeople and American professionals, aged 20 to 70+, each with a different reason to be there: an exam, a job, a business trip or just practice. Lessons ran 50 minutes, so in the first few minutes of a first meeting I had to work out what the person really needed and change the plan on the spot. It's the same skill I use now to find the question behind a stakeholder's request.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education" aria-labelledby="edu-h">
+      <h2 id="edu-h">Education across three countries</h2>
+      <ul class="schools">
+        <li><span class="school">Georgia Institute of Technology</span><span>M.S. Computer Science, part-time, since 2026</span><span class="place">USA</span></li>
+        <li><span class="school">George Washington University</span><span>M.S. Data Science, 2025. Dean's Award fellowship</span><span class="place">USA</span></li>
+        <li><span class="school">The University of Tokyo</span><span>Master of Management, 2021</span><span class="place">Japan</span></li>
+        <li><span class="school">Josai International University</span><span>B.S. Management Information Systems, 2017</span><span class="place">Japan</span></li>
+        <li><span class="school">Dalian University of Foreign Languages</span><span>Bachelor of Management, Marketing (Japanese)</span><span class="place">China</span></li>
+      </ul>
+    </section>
+
+    <section id="beyond" aria-labelledby="beyond-h">
+      <h2 id="beyond-h">Leadership and events</h2>
+      <div class="lead-block">
+        <h3>Volunteer, AI Dev 26 x SF, 2026</h3>
+        <p>Selected to volunteer at DeepLearning.AI's developer conference, hosted by Andrew Ng: two days, 3,000+ AI developers at Pier 48 in San Francisco. Worked front of house and backstage across both days, from registration to whatever the main stage needed during Andrew Ng's keynote and the headline sessions.</p>
+      </div>
+      <div class="lead-block">
+        <h3>Volunteer, IMF / World Bank Spring Meetings, 2025</h3>
+        <p>Supported sessions at the Spring Meetings in Washington, DC, a gathering of finance ministers, central bankers and global leaders, livestreamed worldwide, with AI and the economy high on the agenda. Most of the job was the unplanned: last-minute changes, speaker and attendee requests, and working with press and broadcast teams so live sessions started and ran on time.</p>
+      </div>
+      <div class="lead-block">
+        <h3>Student event organizer, University of Tokyo, 2018 – 2021</h3>
+        <p>Organized academic and cultural exchange events and handled outreach to partner organizations, representing UTokyo at events with other universities, including Waseda. For our largest annual event, I hosted on stage, wrote the hosts' scripts, and ran rehearsals, registration, volunteers and security.</p>
+      </div>
+      <ul class="minor">
+        <li><span class="title">Microsoft AI Tour</span><span>San Francisco, 2025</span></li>
+      </ul>
+      <p class="langs">Languages: Chinese, English, Japanese (JLPT N1), and some Cantonese.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+    <p>Hiring for product data science? <a href="mailto:ericazhaoxy@gmail.com">ericazhaoxy@gmail.com</a></p>
+    <p class="small"><a href="https://www.linkedin.com/in/ericazhaoxy/">LinkedIn</a> <a href="https://github.com/ericazhaoxy">GitHub</a> <a href="Xueyang_Zhao_Resume.pdf">Resume</a></p>
+    </div>
+  </footer>
+</body>
+</html>

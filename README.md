@@ -1,5 +1,6 @@
-# Erica Zhao Portfolio Site
+# ericazhaoxy.github.io
 
-This is the portfolio site for Erica Zhao!
+Personal site of Xueyang (Erica) Zhao. Plain HTML and CSS, no build step.
 
-View it live at: [https://ericazhaoxy.github.io/](https://ericazhaoxy.github.io/)
+- Edit text in `index.html`, styles in `styles.css`.
+- Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
