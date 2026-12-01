@@ -191,7 +191,7 @@ main > section > :not(h2) { grid-column: 2; }
 .feature h3 { font-size: clamp(1.5rem, 2.8vw, 1.9rem); font-weight: 650; letter-spacing: -0.015em; }
 .feature p { margin: 0 0 1rem; max-width: 62ch; }
 .when { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0.25rem 0 1.1rem !important; }
-.note { color: var(--muted); font-style: italic; }
+.note { color: var(--muted); font-family: var(--sans); font-size: 0.95rem; }
 
 .stats {
   display: grid;
@@ -304,6 +304,13 @@ main > section > :not(h2) { grid-column: 2; }
 .skills { list-style: none; margin: 0.55rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .skills li { font-family: var(--sans); font-size: 0.8rem; line-height: 1.3; color: var(--blue-ink); background: var(--blue-wash); border-radius: 999px; padding: 0.2rem 0.65rem; }
 .lead-block .skills li { color: var(--pink-ink); background: var(--pink-wash); }
+
+.toolkit { margin: 0; display: grid; gap: 0.6rem; }
+.toolkit div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+.toolkit div:last-child { border-bottom: 0; }
+.toolkit dt { font-family: var(--sans); font-weight: 600; }
+.toolkit dd { margin: 0; color: var(--muted); }
+@media (max-width: 720px) { .toolkit div { grid-template-columns: 1fr; gap: 0.1rem; } }
 
 .langs { margin: 1.5rem 0 0; color: var(--muted); }
 
