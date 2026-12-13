@@ -14,7 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261201a">
+  <link rel="stylesheet" href="styles.css?v=20261213a">
 </head>
 <body>
   <a class="skip" href="#work">Skip to projects</a>
@@ -101,14 +101,19 @@
 
       <article class="feature" id="job-agent">
         <div class="feature-body">
-          <h3>AI Job Search Agent</h3>
-          <p class="when">In Progress, Since Nov 2026</p>
-          <p>An agent that matches a resume to job descriptions and drafts tailored applications, with a person approving every step. Personal details are redacted before anything reaches the model.</p>
-          <p class="note">Code and Demo Coming Soon</p>
+          <h3>Job Agent</h3>
+          <p class="when">AI Agent Built with Gemini and Google ADK, Dec 2026</p>
+          <p>An agent that tailors a whole career to each job: it pulls projects from resumes, GitHub and the web into one library, researches the company, scores fit and chooses which projects to show for that role. Built solo for the AGENT STACK 48 hackathon.</p>
+          <p>LLMs can invent experience, so a verification layer with no AI checks every claim: matches must quote the candidate's own materials, the fit score is a transparent formula, and unsupported bullets are flagged. Nothing is saved or sent without human approval.</p>
+          <p class="actions">
+            <a href="https://job-agent-erica.streamlit.app">Live Demo</a>
+            <a href="https://github.com/ericazhaoxy/job-agent">Code on GitHub</a>
+            <a href="https://youtu.be/uA4HpIl--7I">Demo Video</a>
+          </p>
         </div>
-        <div class="shot placeholder" aria-hidden="true">
-          <span>Resume</span><span>Job Description</span><span>Tailored Draft</span><span>Human Review</span>
-        </div>
+        <a class="shot" href="https://job-agent-erica.streamlit.app" tabindex="-1">
+          <img src="job-agent.jpg" alt="Job Agent: Career Vault, fit score, projects chosen and verified matches." width="1200" height="675" loading="lazy">
+        </a>
       </article>
 
       <h3 class="minor-h">More Projects</h3>
@@ -182,7 +187,7 @@
       <dl class="toolkit">
         <div><dt>Analysis</dt><dd>Python, SQL, R, pandas</dd></div>
         <div><dt>Experimentation</dt><dd>A/B Testing, CUPED/CUPAC, Sequential Testing, Uplift Modeling</dd></div>
-        <div><dt>Machine Learning</dt><dd>XGBoost, LightGBM, SHAP, LLM Evaluation, AI Agents</dd></div>
+        <div><dt>Machine Learning</dt><dd>XGBoost, LightGBM, SHAP, LLM Evaluation, AI Agents, Gemini API, Google ADK</dd></div>
         <div><dt>Data and BI</dt><dd>MySQL, MongoDB, ETL, Tableau, Power BI, Excel, Streamlit</dd></div>
         <div><dt>Cloud and Tools</dt><dd>GCP Cloud Run, Git, GitHub Actions</dd></div>
       </dl>
